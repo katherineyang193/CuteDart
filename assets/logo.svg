@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 190" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="lemon" x2="0" y2="1">
+      <stop stop-color="#fff69e"/><stop offset=".5" stop-color="#ffdf53"/><stop offset="1" stop-color="#ffae3f"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".55" stop-color="#fffcf1"/><stop offset="1" stop-color="#a0ecf9"/>
+    </linearGradient>
+    <path id="c" d="M101 55C72 31 34 59 35 96C35 134 70 148 100 121
+      M141 44L138 98C137 132 187 130 188 97L192 40
+      M227 38L277 36M252 39L249 113
+      M351 36L310 35L307 114L349 114M309 74L345 74"/>
+    <path id="d" transform="translate(10 0)" d="M403 36L399 114C474 125 479 32 403 36
+      M470 117L506 43L529 124M483 94L519 97
+      M566 128L570 50C637 46 631 102 570 94L608 136
+      M648 61L694 66M672 67L661 142"/>
+    <g id="word"><use xlink:href="#c"/><use xlink:href="#d"/></g>
+  </defs>
+  <g transform="translate(18 8) scale(.88 1) skewX(-3)">
+    <use xlink:href="#word" stroke="#fff" stroke-width="55" y="5"/>
+    <use xlink:href="#word" stroke="#233e66" stroke-width="43" y="8"/>
+    <use xlink:href="#word" stroke="#233e66" stroke-width="42"/>
+    <use xlink:href="#c" stroke="#d77932" stroke-width="29" y="3"/>
+    <use xlink:href="#d" stroke="#56badd" stroke-width="29" y="3"/>
+    <use xlink:href="#c" stroke="url(#lemon)" stroke-width="29" y="-2"/>
+    <use xlink:href="#d" stroke="url(#snow)" stroke-width="29" y="-2"/>
+    <path stroke="#fffde7" stroke-width="5.6" d="M36 72q6-17 25-27M134 39l-1 9M184 35l-1 7M221 29l18-1M305 27h17M409 28h17M507 44l-7 12M576 41l15 1M654 52l11 1"/>
+  </g>
+</svg>
