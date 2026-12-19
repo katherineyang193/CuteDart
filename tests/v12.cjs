@@ -14,11 +14,11 @@ const bullHit = {label:'BULL',score:50,kind:'bull'};
 const missHit = {label:'MISS',score:0,kind:'miss'};
 const bustHit = {...bullHit,score:0,label:'BUST'};
 
-test('verified V1.1.1 engine, tracker, round UI and original art',()=>{
+test('verified V1.2.1 engine, tracker, round UI and original art',()=>{
   const expected = {
     "assets/capybara.svg":"8105e5dbbfc136a39c456b1af648d0de4f2fd1bc",
     "characters.js":"d6f53ce5c8e8d68836762659569bc762b86764af",
-    "game.js":"5dd4c9c71779cf8ffe850db90bb581fd07bcb571",
+    "game.js":"fe907357700c353d2cc4bcf4bc9b7e50bacff950",
     "gesture.js":"0ccb7b6ab869eebf7f96bfc1e22ef6aa0643eca8",
     "round-ui.js":"3e2421dffc1e82a6a5c2fd9151412aaab7b8eba8"
   };

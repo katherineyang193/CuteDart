@@ -124,6 +124,12 @@ async function test(url,browser) {
       return errors;
     });
     check(!overlaps.length,label+' '+overlaps.join(', '));
+    if(width!==740){
+      await page.waitForSelector(".result-board-fx.show canvas");
+      const result=await page.locator(".result-board-fx canvas").boundingBox();
+      assert.deepEqual(result,await page.locator("#arBoard").boundingBox());
+      assert.equal(await page.locator(".target-guide").isVisible(),false);
+    }
     await page.click('#cameraThrowMode');
     await page.waitForFunction(()=>!document.fullscreenElement);
     await page.click('#cameraHomeBtn');
