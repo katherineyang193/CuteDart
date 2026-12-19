@@ -4,6 +4,12 @@ const {w,d,tick}=game;
 const {contexts,sound,reset}=w.CuteDartV11.controllers;
 const hit=(x,y)=>JSON.parse(w.eval(`JSON.stringify(hitScore(${x},${y}))`));
 assert.deepEqual(hit(210,210),{score:50,label:'BULL',kind:'bull'});assert.equal(hit(700,700).score,0);
+for(let i=0;i<20;i++){
+  const a=(i+.5)*Math.PI/10-Math.PI/2;
+  const n=[20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5][i];
+  for(const [r,expected] of [[10,50],[20,25],[29,n],[81,n],[83,3*n],[93,3*n],[95,n],[139,n],[141,2*n],[150,2*n],[152,n],[197,n],[199,0]])
+    assert.equal(hit(210+r*Math.cos(a),210+r*Math.sin(a)).score,expected);
+}
 const normal={x:235,y:101},triple={x:225,y:124},dbl={x:235,y:67},bull={x:210,y:210},miss={x:500,y:500};
 assert.equal(hit(normal.x,normal.y).kind,'single');assert.equal(hit(triple.x,triple.y).label,'T20');assert.equal(hit(dbl.x,dbl.y).kind,'double');
 w.eval('newGame("practice")');function commit(p){w.eval(`commitThrow(${JSON.stringify(p)})`)}

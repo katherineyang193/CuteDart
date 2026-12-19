@@ -196,7 +196,8 @@
 #cameraScreen.throwing .v11-mascot {width:min(10vw,17dvh,192px);height:auto;aspect-ratio:1;transition:none}
 #cameraScreen.throwing .v11-bubble {font-size:clamp(12px,1.15vw,19px);padding:5px 7px;bottom:87%}
 #cameraScreen .hit-closeup .fx-ring {width:min(60vw,43dvh,420px)}
-#cameraScreen .result-board-fx {width:min(55vw,45dvh,480px)}
+#cameraScreen .result-board-fx canvas {opacity:1;transition:none}
+#cameraScreen.fx-sequence :is(.target-guide,.board-phase-label),#arBoard:has(.result-board-fx.show) #cameraBoard {visibility:hidden}
 #cameraScreen .fx-score,#cameraScreen .fx-caption {font-size:clamp(16px,2vw,32px);bottom:-5dvh;padding:4px 15px}
 #cameraScreen .celebration-fx {z-index:36}
 #cameraScreen .celebrate-character {width:12vw!important;height:19dvh!important;right:16%!important;bottom:18%!important}
